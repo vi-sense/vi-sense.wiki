@@ -1,0 +1,1 @@
+Here the keys, values and their meaning used in the frontend will be explained.
