@@ -4,7 +4,7 @@ Table of Content:
 
 [1. API](https://github.com/vi-sense/vi-sense/wiki/API)
 
-[2. Conepts](https://github.com/vi-sense/vi-sense/wiki/Concepts,-Notes-and-general-BIM-information)
+[2. Concepts](https://github.com/vi-sense/vi-sense/wiki/Concepts,-Notes-and-general-BIM-information)
 
 [3. Milestone-Plan](https://github.com/vi-sense/vi-sense/wiki/Milestone-Plan)
 
