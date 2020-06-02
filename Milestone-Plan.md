@@ -1,4 +1,3 @@
-***
 **Sprint 3 (21.05 – 03.06)**
 * info pane
 * timeline (aktueller Zeitpunkt) 
