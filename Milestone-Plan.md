@@ -1,5 +1,3 @@
-https://docs.google.com/document/d/1WnWx7kiblhoiUt9mWOllqGQTGV1FP6ToERlwO2LbFHw/edit
-
 ***
 **Sprint 3 (21.05 – 03.06)**
 * info pane
