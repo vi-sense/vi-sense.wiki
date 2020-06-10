@@ -20,6 +20,7 @@
 * gegebenenfalls repositionieren
 * modelle perfektionieren (Texture-Ordner)
 * landingpage erstellen (Tom bereit vor)
+* clipping plane?
 
 ***
 **Sprint 6 (02.07 – 15.07) // Showtime Vorbereitung**
