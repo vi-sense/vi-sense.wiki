@@ -8,6 +8,8 @@ Table of Content:
 
 [3. Milestone-Plan](https://github.com/vi-sense/vi-sense/wiki/Milestone-Plan)
 
-[4. Storage](https://github.com/vi-sense/vi-sense/wiki/Storage)
+[4. Project-Page](https://github.com/vi-sense/vi-sense/wiki/Project-Page)
+
+[5. Storage](https://github.com/vi-sense/vi-sense/wiki/Storage)
 
 
